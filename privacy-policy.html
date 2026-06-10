@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoScroll — Privacy Policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #111; line-height: 1.6; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.8em; }
+</style>
+</head>
+<body>
+<h1>NoScroll — Privacy Policy</h1>
+<p><em>Last updated: 10 June 2026</em></p>
+
+<p>NoScroll is an app that helps you stop doomscrolling. This policy explains what data the
+app handles. The short version: <strong>everything stays on your device; we collect
+nothing.</strong></p>
+
+<h2>Data we collect</h2>
+<p>None. NoScroll has no servers, no analytics, no advertising SDKs, and no accounts. The
+app does not even request the INTERNET permission, so it is technically unable to transmit
+data off your device.</p>
+
+<h2>What the app processes locally</h2>
+<ul>
+  <li><strong>Foreground app &amp; scroll events</strong> — via Android's Accessibility API,
+      NoScroll receives events <em>only from the apps you choose to limit</em>, to measure
+      active scrolling time. It cannot read screen content. Events from all other apps
+      (banking, email, …) are filtered out by Android and never reach NoScroll.</li>
+  <li><strong>Your settings</strong> — chosen apps, time limits, and block timers are stored
+      in the app's private storage on your device.</li>
+  <li><strong>Next alarm time</strong> — read from the system to offer the morning
+      check-in; never stored beyond that purpose.</li>
+</ul>
+<p>None of this leaves your phone. Uninstalling the app deletes all of it.</p>
+
+<h2>Accessibility API disclosure</h2>
+<p>NoScroll uses the AccessibilityService API for its core functionality: detecting which
+of your selected apps is in the foreground and whether you are actively scrolling, so it
+can warn you and pause the app. It is restricted at the operating-system level to the apps
+you select, declares no ability to read window content or perform gestures, and uses the
+data for no other purpose.</p>
+
+<h2>Purchases</h2>
+<p>The optional "NoScroll Pro" upgrade is processed entirely by Google Play Billing.
+NoScroll never sees your payment details. Refer to
+<a href="https://policies.google.com/privacy">Google's Privacy Policy</a> for how Google
+processes purchase data.</p>
+
+<h2>Children</h2>
+<p>NoScroll does not collect data from anyone, including children.</p>
+
+<h2>Changes &amp; contact</h2>
+<p>If this policy changes, the updated version will be published at this address. Questions:
+contact the developer via the Play Store listing's contact email.</p>
+</body>
+</html>
